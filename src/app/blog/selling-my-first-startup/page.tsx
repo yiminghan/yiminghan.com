@@ -29,8 +29,10 @@ function Section({
 
 export default function SellingMyFirstStartup() {
   return (
-    <div className="max-w-[1000px]">
-      <h1>Selling My First Startup:</h1>
+    <div className="w-full max-w-[72ch] text-sm leading-relaxed sm:text-base md:text-lg">
+      <h1 className="text-lg font-bold sm:text-xl md:text-2xl">
+        Selling My First Startup:
+      </h1>
       <p>
         <span>
           the story of working on something for 14 months and selling it in 4
@@ -43,21 +45,25 @@ export default function SellingMyFirstStartup() {
         content={
           <>
             <div className="flex flex-col items-center">
-              <div className="gap-xl flex flex-col pb-[6px] xl:flex-row">
+              <div className="flex w-full flex-col items-center gap-4 pb-2 md:flex-row">
                 <Image
+                  className="h-auto w-full max-w-[400px] md:min-w-0 md:flex-1"
                   src="/blog/early-product-1.png"
                   alt="early product v1"
                   width={644}
                   height={1124}
                 />
                 <Image
+                  className="h-auto w-full max-w-[400px] md:min-w-0 md:flex-1"
                   src="/blog/early-product-2.png"
                   alt="early product v2"
                   width={644}
                   height={1124}
                 />
               </div>
-              Early Products of the Company
+              <span className="mt-1 text-center text-xs text-slate-500 sm:text-sm dark:text-stone-400">
+                Early Products of the Company
+              </span>
             </div>
             <p>
               <br />
@@ -130,13 +136,15 @@ export default function SellingMyFirstStartup() {
           <>
             <div className="flex flex-col items-center">
               <Image
-                className="pb-[14px]"
+                className="h-auto w-full max-w-[400px] pb-2"
                 src="/blog/churn.png"
                 alt="1"
                 width={644}
                 height={1124}
               />
-              Sweet Sweet Churn
+              <span className="mt-1 text-center text-xs text-slate-500 sm:text-sm dark:text-stone-400">
+                Sweet Sweet Churn
+              </span>
             </div>
             <p>
               <br />

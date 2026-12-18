@@ -47,12 +47,12 @@ export default function RootLayout({
           href="/favicon-16x16.png"
         />
       </head>
-      <body className="relative">
+      <body className="relative flex min-h-dvh flex-col bg-white text-slate-800 dark:bg-stone-800 dark:text-stone-200">
         <Header />
-        <main className="flex h-full min-h-screen w-full flex-col items-center overflow-auto bg-white text-slate-800 dark:bg-stone-800 dark:text-stone-200">
+        <main className="flex w-full flex-1 flex-col items-start overflow-x-clip">
           <hr className="w-full dark:hidden"></hr>
 
-          <div className="flex w-full flex-col justify-center gap-[1.25rem] px-[2.5rem] py-[1.25rem] leading-5">
+          <div className="flex w-full flex-col justify-center gap-6 px-5 py-5 pb-16 leading-6 sm:gap-[1.25rem] sm:px-[2.5rem] sm:py-[1.25rem] sm:pb-12 sm:leading-relaxed">
             {children}
           </div>
           {/* <div className="ggrid pointer-events-none top-0 opacity-0 dark:opacity-5"></div> */}

@@ -12,8 +12,10 @@ export const metadata = pageMetadata({
 
 export default function QuittingAgain() {
   return (
-    <div className="max-w-[1000px]">
-      <h1>Quitting, Again</h1>
+    <div className="w-full max-w-[72ch] text-sm leading-relaxed sm:text-base md:text-lg">
+      <h1 className="text-lg font-bold sm:text-xl md:text-2xl">
+        Quitting, Again
+      </h1>
       <br />
       <p>
         Earlier this year,{" "}
@@ -34,10 +36,13 @@ export default function QuittingAgain() {
         something new again.
       </p>
       <br />
-      Landbase, like any company, has its challenges, but overall it&apos;s a
-      good company to work for. My manager was really supportive and the team
-      was nice. I got to grow the Toronto team from 0 to 4 members, and witness
-      a lot of company growth first hand.
+      <p>
+        Landbase, like any company, has its challenges, but overall it&apos;s a
+        good company to work for. My manager was really supportive and the team
+        was nice. I got to grow the Toronto team from 0 to 4 members, and witness
+        a lot of company growth first hand.
+      </p>
+      <br />
       <p>
         But as Naval said, &quot;A taste of freedom can make you
         unemployable&quot;. Ever since I&apos;ve experienced what it&apos;s like
@@ -71,7 +76,7 @@ export default function QuittingAgain() {
       </p>
       <br />
       <Image
-        className="mx-auto"
+        className="mx-auto h-auto max-w-full"
         src={"/blog/one-life.png"}
         width={400}
         height={400}

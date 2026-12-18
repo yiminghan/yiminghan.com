@@ -48,7 +48,7 @@ function PaperComponent({ title, link }: { title: string; link: string }) {
 export default function Readings() {
   return (
     <>
-      <div>
+      <div className="w-full max-w-4xl space-y-1.5 text-sm sm:text-base md:text-lg lg:text-xl">
         <h5>Books:</h5>
         <BookComponent
           bookTitle="Fooled by Randomness"

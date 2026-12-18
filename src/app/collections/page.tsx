@@ -23,7 +23,7 @@ function LinkComponent({ title, link }: { title: string; link: string }) {
 export default function Collections() {
   return (
     <>
-      <div>
+      <div className="w-full max-w-4xl text-sm sm:text-base md:text-lg lg:text-xl">
         <h5>Great Web Visual Design:</h5>
         <LinkComponent
           title="Cari Aesthetics"

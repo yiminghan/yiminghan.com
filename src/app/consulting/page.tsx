@@ -10,7 +10,7 @@ export const metadata = pageMetadata({
 
 
 const textClass =
-  "w-full text-sm sm:w-11/12 sm:text-base md:w-10/12 md:text-lg lg:w-9/12 lg:text-xl xl:w-8/12";
+  "w-full max-w-4xl text-sm sm:text-base md:text-lg lg:text-xl";
 
 const caseStudies = [
   {
@@ -40,7 +40,7 @@ export default function ConsultingPage() {
           — we&apos;ll start there.
         </p>
         <p className="mt-4">What we can help with</p>
-        <ul className="mt-2 list-disc pl-5">
+        <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>Custom RAG &amp; Agentic Applications</li>
           <li>Internal Enterprise-grade AI Tooling</li>
           <li>Traditional Workflow Automation</li>
@@ -51,7 +51,7 @@ export default function ConsultingPage() {
       <div className={textClass}>
         Case Studies
         {caseStudies.map((c) => (
-          <div key={c.title} className="mt-4">
+          <div key={c.title} className="mt-4 space-y-1">
             <p className="font-bold">{c.title}</p>
             <p className="text-slate-500 dark:text-stone-400">{c.client}</p>
             <p>Work - {c.work}</p>
