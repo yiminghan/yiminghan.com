@@ -5,42 +5,49 @@ import { usePathname } from "next/navigation";
 
 function NavLink({ href, text }: { href: string; text: string }) {
   const path = usePathname();
-  const selected = path === href;
+  const isExternal = href.startsWith("http");
+  const selected =
+    href === "/" ? path === "/" : !isExternal && path.startsWith(href);
+
+  const linkSizeClass =
+    "whitespace-nowrap text-sm sm:text-base md:text-lg lg:text-xl";
 
   if (selected) {
     return (
-      <p className="w-full text-sm sm:w-11/12 sm:text-base md:w-10/12 md:text-lg lg:w-9/12 lg:text-xl xl:w-8/12">
-        <span className="text-slate-700 underline dark:text-slate-100">
-          {text}
-        </span>
-      </p>
+      <span
+        className={`${linkSizeClass} text-slate-700 underline underline-offset-4 dark:text-slate-100`}
+      >
+        {text}
+      </span>
     );
   }
   return (
-    <p className="w-full text-sm sm:w-11/12 sm:text-base md:w-10/12 md:text-lg lg:w-9/12 lg:text-xl xl:w-8/12">
-      <a
-        className="text-blue-500 hover:text-blue-700 hover:underline"
-        href={href}
-        target={href.startsWith("http") ? "_blank" : undefined}
-      >
-        {text}
-      </a>
-    </p>
+    <a
+      className={`${linkSizeClass} text-blue-500 hover:text-blue-700 hover:underline`}
+      href={href}
+      target={isExternal ? "_blank" : undefined}
+      rel={isExternal ? "noopener noreferrer" : undefined}
+    >
+      {text}
+    </a>
   );
 }
 
 export function Header() {
   const [, toggleTheme] = useTheme();
   return (
-    <header className="flex w-full flex-col items-start justify-start bg-white px-[2.5rem] py-4 text-slate-800 dark:bg-stone-800 dark:text-stone-200">
-      <div className="flex items-end gap-[1.25rem]">
-        <h1>YiMing Han </h1>
+    <header className="flex w-full flex-col items-start justify-start gap-2 bg-white px-5 py-4 text-slate-800 sm:px-[2.5rem] dark:bg-stone-800 dark:text-stone-200">
+      <div className="flex items-center gap-3 sm:gap-[1.25rem]">
+        <h1 className="text-base font-bold sm:text-lg md:text-xl">
+          YiMing Han
+        </h1>
         <button
           onClick={() => {
             toggleTheme();
           }}
           id="theme-toggle"
           aria-label="Toggle theme"
+          className="-m-1.5 rounded p-1.5"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -56,7 +63,7 @@ export function Header() {
           </svg>
         </button>
       </div>
-      <nav className="grid grid-cols-2 items-center gap-[1ch] font-normal lg:flex">
+      <nav className="flex w-full flex-wrap items-center gap-x-4 gap-y-1.5 font-normal sm:gap-x-[2ch]">
         <NavLink href="/" text="About" />
         <NavLink href="/consulting" text="Consulting" />
         {/* <NavLink href="/readings" text="Readings" /> */}

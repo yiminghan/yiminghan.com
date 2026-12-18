@@ -6,7 +6,7 @@ import { type InterestRequest } from "@/app/api/consulting/route";
 type Status = "idle" | "submitting" | "success" | "error";
 
 const inputClass =
-  "w-full border border-slate-300 bg-white px-2 py-1 text-slate-800 outline-none focus:border-blue-500 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-200 dark:[color-scheme:dark]";
+  "w-full rounded-none border border-slate-300 bg-white px-3 py-2 text-base text-slate-800 outline-none focus:border-blue-500 dark:border-stone-600 dark:bg-stone-900 dark:text-stone-200 dark:[color-scheme:dark]";
 
 export function InterestForm() {
   const [status, setStatus] = useState<Status>("idle");
@@ -66,7 +66,7 @@ export function InterestForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="self-start text-blue-500 hover:text-blue-700 hover:underline disabled:opacity-50"
+        className="self-start py-1.5 text-blue-500 hover:text-blue-700 hover:underline disabled:opacity-50"
       >
         {status === "submitting" ? "[sending...]" : "[send]"}
       </button>

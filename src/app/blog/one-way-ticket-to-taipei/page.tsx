@@ -12,8 +12,10 @@ export const metadata = pageMetadata({
 
 export default function OneWayTicketToTaipei() {
   return (
-    <div className="max-w-[1000px]">
-      <h1>I booked a one way ticket to Taipei</h1>
+    <div className="w-full max-w-[72ch] text-sm leading-relaxed sm:text-base md:text-lg">
+      <h1 className="text-lg font-bold sm:text-xl md:text-2xl">
+        I booked a one way ticket to Taipei
+      </h1>
       <br />
       <p>
         When I first quit my job in 2023, I had a fleeting thought of travelling
@@ -127,7 +129,7 @@ export default function OneWayTicketToTaipei() {
       <br />
       <div className="flex flex-col items-center">
         <Image
-          className="mx-auto"
+          className="mx-auto h-auto max-w-full"
           src={"/blog/airport-to-taipei.png"}
           width={400}
           height={400}

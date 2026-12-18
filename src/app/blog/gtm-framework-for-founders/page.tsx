@@ -10,8 +10,10 @@ export const metadata = pageMetadata({
 
 export default function GTMFrameworkForFounders() {
   return (
-    <div className="max-w-[1000px]">
-      <h1>GTM Framework for Founders With 0 Customers</h1>
+    <div className="w-full max-w-[72ch] text-sm leading-relaxed sm:text-base md:text-lg">
+      <h1 className="text-lg font-bold sm:text-xl md:text-2xl">
+        GTM Framework for Founders With 0 Customers
+      </h1>
       <br />
       <p>
         I&apos;ve run a tech-enabled sales agency for the past 2 years and built
@@ -45,7 +47,7 @@ export default function GTMFrameworkForFounders() {
       </p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">Step 1: Build Your List</h2>
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">Step 1: Build Your List</h2>
       <br />
       <p>
         Your list is your target customer. Be specific:
@@ -93,7 +95,7 @@ export default function GTMFrameworkForFounders() {
         are starting out.
       </p>
       <br />
-      <h3 className="text-lg font-bold">Tools (Keep It Cheap)</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">Tools (Keep It Cheap)</h3>
       <br />
       <p className="font-semibold">List Building / Email Tools:</p>
       <ul className="list-disc pl-6">
@@ -122,7 +124,7 @@ export default function GTMFrameworkForFounders() {
         cancel, they often offer another one later.
       </p>
       <br />
-      <h3 className="text-lg font-bold">What About Phone Numbers?</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">What About Phone Numbers?</h3>
       <br />
       <p>
         Good phone data providers usually require 1-year contracts.
@@ -142,7 +144,7 @@ export default function GTMFrameworkForFounders() {
       <p>Email/LinkedIn is simpler for early validation.</p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">Step 2: Outreach</h2>
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">Step 2: Outreach</h2>
       <br />
       <p>
         In general, you want to think about outreach in terms of sequences, not
@@ -173,7 +175,7 @@ export default function GTMFrameworkForFounders() {
         <li>Good pain point messaging</li>
       </ul>
       <br />
-      <h3 className="text-lg font-bold">Messaging Principles</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">Messaging Principles</h3>
       <br />
       <p>
         Do not copy a generic template. Actually spend a good amount of time
@@ -186,14 +188,14 @@ export default function GTMFrameworkForFounders() {
       </p>
       <br />
       <p className="font-semibold">Bad:</p>
-      <div className="bg-gray-100 dark:bg-gray-800 p-4 rounded-md my-2">
+      <div className="my-2 rounded-md bg-slate-100 p-4 dark:bg-stone-900">
         <p>Hi &#123;first name&#125;,</p>
         <p>I&apos;m building &#123;x&#125;.</p>
         <p>Are you interested in a 15-minute call?</p>
       </div>
       <br />
       <p className="font-semibold">Better:</p>
-      <div className="bg-gray-100 dark:bg-gray-800 p-4 rounded-md my-2">
+      <div className="my-2 rounded-md bg-slate-100 p-4 dark:bg-stone-900">
         <p>Hi &#123;first name&#125;,</p>
         <p>
           I&apos;m building a tool that solves &#123;problem X&#125; for
@@ -227,7 +229,7 @@ export default function GTMFrameworkForFounders() {
         </li>
       </ul>
       <br />
-      <h3 className="text-lg font-bold">A Framework I Like</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">A Framework I Like</h3>
       <br />
       <p>
         I like Robert Cialdini&apos;s principles from{" "}
@@ -258,7 +260,7 @@ export default function GTMFrameworkForFounders() {
         least one.
       </p>
       <br />
-      <h3 className="text-lg font-bold">Caveat</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">Caveat</h3>
       <br />
       <p>
         There is no universal &quot;right&quot; messaging. If something works for
@@ -272,7 +274,7 @@ export default function GTMFrameworkForFounders() {
         <li>Refining positioning and messaging based on outcomes</li>
       </ul>
       <br />
-      <h3 className="text-lg font-bold">Outreach Tools</h3>
+      <h3 className="text-sm font-bold sm:text-base md:text-lg">Outreach Tools</h3>
       <br />
       <p className="font-semibold">Email:</p>
       <ul className="list-disc pl-6">
@@ -292,7 +294,7 @@ export default function GTMFrameworkForFounders() {
       <p>Tools are commoditized now, just pick one.</p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">Use Your Natural Advantage</h2>
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">Use Your Natural Advantage</h2>
       <br />
       <p>
         How would you feel if a senior director at OpenAI tries to message you
@@ -328,7 +330,7 @@ export default function GTMFrameworkForFounders() {
       </p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">Warm &gt;&gt;&gt; Cold</h2>
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">Warm &gt;&gt;&gt; Cold</h2>
       <br />
       <p>
         Cold outreach works. But warm outreach works significantly better.
@@ -355,7 +357,7 @@ export default function GTMFrameworkForFounders() {
       </p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">
         Know Where Your Customer Is
       </h2>
       <br />
@@ -377,7 +379,7 @@ export default function GTMFrameworkForFounders() {
       </p>
       <br />
       <hr className="h-[1px] pb-[19px]" />
-      <h2 className="text-xl font-bold">Always Be Selling</h2>
+      <h2 className="text-base font-bold sm:text-lg md:text-xl">Always Be Selling</h2>
       <br />
       <p>
         Ultimately, the biggest bottleneck and blocker I see is people being too
